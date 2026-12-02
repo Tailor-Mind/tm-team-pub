@@ -1,12 +1,12 @@
 # TailorMind — Talent
 
-Hiring site for TailorMind, remote, based in Peru. Open: Product & Quality Analyst (AI-empowered, no coding required). Closed: Senior Full-stack Developer.
+Hiring site for TailorMind, remote, based in Peru. Open: Product & Quality Analyst (AI-empowered, no coding required) and Senior Full-stack Developer (December 2026 round, closes 21 December, one more hire). Rounds and dates: /en/openings/.
 Bilingual: English (/en/) and Spanish (/es/).
 
 ## Key pages
 - /en/ , /es/                  — landing
 - /en/product/ , /es/product/  — Product & Quality Analyst: role, pay, process and application form (open)
-- /en/role/ , /es/role/        — job description (Senior Full-stack, AI-empowered; closed)
+- /en/role/ , /es/role/        — job description (Senior Full-stack, AI-empowered; open)
 - /en/process/ , /es/process/  — 5-stage hiring process, ~2–3 weeks total
 - /en/flow/ , /es/flow/        — Mermaid flow diagrams of the process
 - /en/assessment/ , /es/assessment/ — autonomy + criterio assessment overview

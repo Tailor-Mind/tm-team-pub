@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base lang="en" title="Openings — TailorMind" description="Which roles have an open hiring round, until when, and how many people we are looking for.">
+  <h1>Openings</h1>
+  <p class="lead">A profile describes the role. An opening is one concrete round to fill it: with dates, and with how many people we are looking for.</p>
+  <p>One profile can have several openings. What we ask for and how we assess it lives on the profile page and does not change from round to round; only the dates here do.</p>
+
+  <h2>Open</h2>
+  <div class="not-prose my-4 grid gap-4 text-[15px] leading-relaxed">
+    <div class="p-4 rounded border border-emerald-300 bg-emerald-50">
+      <p class="font-semibold m-0">Senior Full-stack Developer · December 2026 · <span class="text-emerald-800">open</span></p>
+      <p class="m-0 mt-1"><strong>Closes Monday 21 December at 11:59 PM (Peru time).</strong> We are looking for <strong>one person</strong>: we already hired the first one in the October round.</p>
+      <p class="m-0 mt-2"><a href={`${b}/en/role/`}>See the profile</a> · <a href={`${b}/en/process/`}>Process</a> · <a href={`${b}/en/apply/`}>Apply</a></p>
+    </div>
+    <div class="p-4 rounded border border-emerald-300 bg-emerald-50">
+      <p class="font-semibold m-0">Product &amp; Quality Analyst · November 2026 · <span class="text-emerald-800">open</span></p>
+      <p class="m-0 mt-1">No coding required. 40 hours a week, Peru only.</p>
+      <p class="m-0 mt-2"><a href={`${b}/en/product/`}>See the profile and apply</a></p>
+    </div>
+  </div>
+
+  <h2>Closed</h2>
+  <ul>
+    <li><strong>Senior Full-stack Developer · October 2026.</strong> Closed on 26 October. We replied to every person and hired one.</li>
+  </ul>
+</Base>

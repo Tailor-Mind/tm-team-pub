@@ -3,6 +3,7 @@ export const defaultLang = 'en';
 
 export const ui = {
   en: {
+    'nav.openings': 'Openings',
     'nav.process': 'Process',
     'nav.role': 'Developer',
     'nav.product': 'Analyst',
@@ -20,6 +21,7 @@ export const ui = {
     'comp.gateSubmit': 'Reveal',
   },
   es: {
+    'nav.openings': 'Convocatorias',
     'nav.process': 'Proceso',
     'nav.role': 'Desarrollo',
     'nav.product': 'Analista',
