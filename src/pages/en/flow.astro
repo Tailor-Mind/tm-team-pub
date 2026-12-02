@@ -7,7 +7,7 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
   <p>Candidate journey from application to offer. Diagrams render from Mermaid source committed in the repo.</p>
 
   <h2>Hiring funnel</h2>
-  <p><img src={`${b}/img/flows/hiring-funnel.svg`} alt="Hiring funnel: Application → Screening → Take-home (pass/reject) → Tech interview → Offer & negotiation." /></p>
+  <p><img src={`${b}/img/flows/hiring-funnel.svg`} alt="Hiring funnel: Application → Screening → Take-home (pass/reject) → Two tech interviews → Offer & negotiation." /></p>
 
   <h2>Take-home scoring</h2>
   <p><img src={`${b}/img/flows/scoring.svg`} alt="Take-home scoring flow: Criterio score + Autonomy score + Tech score → pass/reject." /></p>
@@ -18,10 +18,11 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
   A[Application] --> B[Screening]
   B -->|pass| C[Take-home]
   B -->|reject| X1[Polite reject]
-  C -->|pass| D[Tech interview]
+  C -->|pass| D[Tech interview 1]
+  D --> D2[Tech interview 2]
   C -->|reject| X2[Polite reject]
-  D --> E[Offer & negotiation]
-  D -->|no fit| X3[Polite reject]
+  D2 --> E[Offer & negotiation]
+  D2 -->|no fit| X3[Polite reject]
 `}</code></pre>
   </details>
 </Base>
