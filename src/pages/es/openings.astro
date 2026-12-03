@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base lang="es" title="Convocatorias — TailorMind" description="Qué puestos tienen convocatoria abierta, hasta cuándo y cuántas personas buscamos.">
+  <h1>Convocatorias</h1>
+  <p class="lead">Un perfil describe el puesto. Una convocatoria es una ronda concreta para cubrirlo: con fechas, y con cuántas personas buscamos.</p>
+  <p>Un mismo perfil puede tener varias convocatorias. Lo que pedimos y cómo evaluamos está en la página del perfil y no cambia de una ronda a otra; aquí solo cambian las fechas.</p>
+
+  <h2>Abiertas</h2>
+  <p>Revisamos las postulaciones a medida que llegan: no esperes al cierre.</p>
+  <div class="not-prose my-4 grid gap-4 text-[15px] leading-relaxed">
+    <div class="p-4 rounded border border-emerald-300 bg-emerald-50">
+      <p class="font-semibold m-0">Desarrollador Full-stack Senior · diciembre 2026 · <span class="text-emerald-800">abierta</span></p>
+      <p class="m-0 mt-1"><strong>Cierra el lunes 21 de diciembre a las 11:59 PM (hora de Perú).</strong> Buscamos <strong>una persona</strong>: en la convocatoria de octubre ya contratamos a la primera.</p>
+      <p class="m-0 mt-2"><a href={`${b}/es/role/`}>Ver el perfil</a> · <a href={`${b}/es/process/`}>Proceso</a> · <a href={`${b}/es/apply/`}>Postular</a></p>
+    </div>
+    <div class="p-4 rounded border border-emerald-300 bg-emerald-50">
+      <p class="font-semibold m-0">Analista de Producto y Calidad · noviembre 2026 · <span class="text-emerald-800">abierta</span></p>
+      <p class="m-0 mt-1"><strong>Cierra el lunes 21 de diciembre a las 11:59 PM (hora de Perú).</strong> No necesitas saber programar. 40 horas semanales, solo Perú.</p>
+      <p class="m-0 mt-2"><a href={`${b}/es/product/`}>Ver el perfil y postular</a></p>
+    </div>
+  </div>
+
+  <h2>Cerradas</h2>
+  <ul>
+    <li><strong>Desarrollador Full-stack Senior · octubre 2026.</strong> Cerró el 26 de octubre. Respondimos a cada persona y contratamos a una.</li>
+  </ul>
+</Base>

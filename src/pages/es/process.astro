@@ -4,7 +4,7 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <Base lang="es" title="Proceso de contratación — TailorMind">
   <h1>Proceso de contratación</h1>
-  <p>Cuatro etapas, unas dos semanas. Todo asíncrono hasta la entrevista, y dos conversaciones en vivo al final.</p>
+  <p>Cuatro etapas, unas dos semanas. Todo asíncrono hasta las entrevistas, y tres conversaciones en vivo al final: dos técnicas y una final.</p>
 
   <h2>Etapa 1 — Revisión de postulación <small>(~5 días)</small></h2>
   <p>Postulas desde tu terminal: clonas el repo del reto, abres tu agente y escribes <code>/tm-apply</code>. Te pide CV, LinkedIn y <strong>la especificación con la que arrancarías el reto</strong>, y te devuelve tu clave. También está el <a href={`${b}/es/apply/`}>formulario</a> y no resta nada — pero el puesto consiste en dirigir agentes, así que por dónde entras dice algo.</p>
@@ -13,14 +13,13 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
   <h2>Etapa 2 — Take-home <small>(obligatorio · 30 minutos, 40 con la prórroga)</small></h2>
   <p><strong>Es obligatorio: sin take-home entregado no hay Etapa 3.</strong> Cómo funciona está <a href={`${b}/es/take-home/`}>explicado aquí</a>: un juego de plataformas en Lua con LÖVE, 30 minutos (40 si pide la prórroga del minuto 30), y los requisitos llegando mientras trabaja — más de los que caben. El reto en sí se descarga al abrir la partida, no está publicado. Las mismas tres dimensiones que la entrevista — Criterio, Autonomía, Técnico.</p>
 
-  <h2>Etapa 3 — Entrevista técnica <small>(40 min, en vivo)</small></h2>
-  <p>Una sola conversación en vivo, tres partes:</p>
+  <h2>Etapa 3 — Dos entrevistas técnicas <small>(de 30 a 40 min cada una, en vivo)</small></h2>
+  <p>Dos conversaciones, cada una con un desarrollador distinto del equipo. El formato es el mismo; cambia el ángulo. Cada uno te evalúa por su cuenta, sin ver las notas del otro, y recién después las comparamos. Así la decisión no depende de la impresión de una sola persona.</p>
   <ul>
-    <li><strong>Cultura y trayectoria.</strong> Repaso de CV, proyectos recientes, cómo trabajas, fit mutuo.</li>
-    <li><strong>Revisión del take-home.</strong> Conversamos tu entrega — decisiones, trade-offs, qué cambiarías. Indagamos <em>resulting</em> y sesgo retrospectivo sobre una decisión reciente que traigas (qué / por qué / esperado / confianza %).</li>
-    <li><strong>Problema técnico.</strong> Un problema corto en vivo o una extensión del take-home, pair-coding con Claude.</li>
+    <li><strong>Tu entrega y tu trayectoria.</strong> Revisamos tu take-home — decisiones, qué cortaste, qué cambiarías — y le metemos mano en vivo, con tu IA. Repasamos tu experiencia con casos concretos y hacia dónde quieres ir. Indagamos <em>resulting</em> y sesgo retrospectivo sobre una decisión reciente que traigas (qué / por qué / esperado / confianza %).</li>
+    <li><strong>Cómo trabajas.</strong> Cultura, ganas de construir, qué te mueve de la tecnología y cómo usas la IA en el día a día: qué le delegas, qué revisas y qué le descartas.</li>
   </ul>
-  <p><small><strong>Ventana de decisión:</strong> te escribimos con un resultado — oferta o rechazo cordial — en ~5 días hábiles desde la entrevista. No te dejamos colgado; si necesitamos más tiempo, te avisamos.</small></p>
+  <p><small><strong>Ventana de decisión:</strong> te escribimos con un resultado — oferta o rechazo cordial — en ~5 días hábiles desde la segunda entrevista. No te dejamos colgado; si necesitamos más tiempo, te avisamos.</small></p>
 
   <h2>Etapa 4 — Entrevista final y oferta</h2>
   <p>Una conversación con el otro socio: encaje, condiciones, y las preguntas incómodas que deberías hacernos — cuánta pista tenemos, de dónde sale el ingreso hoy, qué pasa si no funciona. Te respondemos con números.</p>
